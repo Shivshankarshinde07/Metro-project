@@ -49,14 +49,13 @@ available inventory.
     requests and respond.
 -   **Stock deduction:** Inventory quantity is updated after an approved
     request, according to the application's workflow.
--   **Database integration:** Application data is connected to Supabase.
+-   **Database integration:** Application data is stored locally in SQLite.
 
 ## 5. Technology Stack
 
 - **Frontend:** HTML, CSS, JavaScript
 - **Backend:** Python and Flask
-- **Database:** Supabase
-- **Environment configuration:** Python dotenv
+- **Database:** SQLite
 
 ## 6. How the System Works
 
@@ -91,7 +90,7 @@ Industrial-commerce/
 ## 8. Requirements
 
 -   Python installed on your system.
--   A Supabase project and database.
+-   SQLite (included with Python).
 -   The Python packages listed in `requirements.txt`.
 -   A web browser.
 
@@ -131,17 +130,7 @@ source venv/bin/activate
 pip install -r requirements.txt
 ```
 
-### Step 4: Configure Supabase
-
-Create a Supabase project and configure the connection details expected
-by the application.
-
-If the project uses environment variables, create a `.env` file in the
-project root and add the variable names and values required by your
-`db.py` or `app.py` configuration. Do not commit real database
-credentials, API keys, or other secrets to GitHub.
-
-### Step 5: Run the application
+### Step 4: Run the application
 
 ``` bash
 python app.py
@@ -180,8 +169,7 @@ factories reduce avoidable production downtime.
 
 ## 13. Security and Data Handling
 
--   Keep Supabase credentials and secret keys outside the public
-    repository.
+- Keep environment-specific configuration outside the public repository.
 -   Use environment variables for sensitive configuration.
 -   Apply appropriate authentication and database access policies.
 -   Validate user input and verify request permissions on the backend.

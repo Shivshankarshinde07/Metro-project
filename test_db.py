@@ -1,10 +1,9 @@
-
 from db import get_parts
+
 
 try:
     parts = get_parts()
-    print("Supabase connection successful!")
+    print("SQLite connection successful!")
     print("Parts currently in database:", parts)
-
-except Exception as e:
-    print("Connection failed:", e)
+except Exception as error:
+    print("Database check failed:", error)

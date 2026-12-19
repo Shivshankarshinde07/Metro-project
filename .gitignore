@@ -4,3 +4,4 @@
 venv/
 __pycache__/
 *.pyc
+industrial_commerce.db
